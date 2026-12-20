@@ -1,0 +1,9 @@
+# Local machine backups, private configs, runtime logs, and secrets
+backups/
+*.log
+*.jsonl
+*.rlp
+.env
+.env.*
+known-peers.json
+jwt.hex
